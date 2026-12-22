@@ -904,3 +904,8 @@ body{background:#fff;word-break:keep-all}
 }
 
 @media(max-width:360px){.header-actions .header-blog{font-size:12px;padding-inline:2px}.header-actions .header-cta,.header-actions .header-chat{font-size:12px;padding-inline:2px}}
+
+/* Gangdaehan business unit mark beside the header name. */
+.brand span{display:inline-flex;align-items:center;gap:6px}
+.brand span::after{content:"";display:block;flex:none;width:40px;height:28px;background:url('kdh-gangdaehan-mark.webp') center 40%/64px 64px no-repeat;border-radius:3px}
+@media(max-width:760px){.brand span{gap:4px}.brand span::after{width:32px;height:24px;background-size:52px 52px}}
